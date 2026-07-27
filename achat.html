@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="css/header_footer.css">
+    <link rel="stylesheet" href="css/header_responsive copy.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index_responsive.css">
+    <link rel="stylesheet" href="css/connexion.css">
+    <link rel="stylesheet" href="css/connexion_responsive.css">
+</head>
+<body>
+     <header>
+        <div class="header_container">
+            <div class="header_box_1" id="header_box_1">
+                                <img class="logo" src="img/logo.svg" alt="" id="logo_1">
+                                <img src="img/logo_2.svg" class="logo" id="logo_2" alt="">
+            <div class="log">AUTO ÉVOLUTION</div>
+            </div>
+            <div id="menue_burger">
+                <div class="burger" id="burger_1"></div>
+                <div class="burger" id="burger_2"></div>
+                <div class="burger" id="burger_3"></div>
+            </div>
+            <div class="header_box_2" id="header_box_2">
+                <nav id="nav">
+                    <ul>
+                        <li><a href="index.html">ACCEUIL</a></li>
+                        <li><a href="info.html">À propos de AUTO ÉVOLUTION</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="achat.html">Contact</a></li>
+                        <li id="moon">
+                            <span class="sun_moon" id="Thème">Thème sombre</span>
+                            <span class="sun_moon" id="svg">
+                            <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
+                            viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" 
+                            stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-moon-icon lucide-moon">
+                            <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/>
+                            </svg>
+                       </span>    
+                        </li>
+                        <li id="sun">
+                            <span class="sun_moon" id="Thème_2">Thème clair</span>
+                            <span class="sun_moon" id="svg_2">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                            width="24" height="24" viewBox="0 0 24 24"
+                             fill="none" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round" 
+                              class="lucide lucide-sun-icon lucide-sun">
+                              <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/>
+                              <path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/>
+                              <path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/>
+                              <path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/>
+                              <path d="m19.07 4.93-1.41 1.41"/></svg>
+                            </span>
+                        </li>
+
+                    </ul>
+                </nav>
+            </div>
+        </div>
+     </header>
+    <main>
+    <div class="content_1" id="contenue_1" >
+            <fieldset class="fieldset">
+                <legend align="center" style="border-radius: 50%;">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="svg"
+                    width="44" height="44" viewBox="0 0 24 24"
+                     fill="none" stroke="#33d17a" stroke-width="2" 
+                     stroke-linecap="round" stroke-linejoin="round"
+                      class="lucide lucide-user-key-icon lucide-user-key">
+                      <path d="M20 11v6"/><path d="M20 13h2"/>
+                      <path d="M3 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 2.072.578"/>
+                      <circle cx="10" cy="7" r="4"/><circle cx="20" cy="19" r="2"/>
+                    </svg>
+                </legend>
+                <form action="#" id="connexion_form" target="_blank" >
+                    <table>
+                        <tr>
+                            <td><label for="user_name">Nom d'utilisateur:</label></td>
+                            <td><input type="text" id="user_name" name="user_name" placeholder="nom utilisateur" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email</label></td>
+                            <td><input type="email" name="email" id="email" placeholder="adresse mail" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="password">Mot de passe:</label></td>
+                            <td><input type="password" id="password" name="password" placeholder="mot de passe" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="loock_password">Voir le mot de passe</label></td>
+                            <td><input type="checkbox" id="loock_password" name="loock_password"></td>
+                        </tr>
+                        <tr>
+                        <tr>
+                            <td colspan="2" align="center"><input type="submit" id="sub" value="SE CONNECTER"></td>
+                        </tr>
+                    </table>
+                            <div class="rotate" id="rotate"></div>
+                </form>
+            </fieldset>
+    </div><br>
+ 
+
+
+    </main>
+
+    <footer >
+        <p align="center">
+            <span style="color: #00a2ff;font-weight: bolder">AUTO ÉVOLUTION</span> — Bafoussam-Cameroun
+
+                © create by NI PRO DEV 
+        </p>
+    </footer>
+
+
+    <script src="JS/connexion.js"></script>
+    <script src="JS/password.js"></script>
+    <script src="JS/inscription.js"></script>
+    <script src="JS/color_pages.js"></script>
+    <script src="JS/header.js"></script>
+</body>
+</html>

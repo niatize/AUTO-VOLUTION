@@ -1,0 +1,81 @@
+.location_content{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+    box-sizing: border-box;
+}
+.child{
+    padding: 20px;
+    margin: 20px;
+    background-color: #bbb8b891;
+    border-radius: 10px;
+    word-break: break-all;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+    top: 0;
+    transition: .5s;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    height: 30vh;
+}
+.child:hover{
+    box-shadow: 0 0 1px 1px yellow;
+    position: relative;
+    top: -10px;
+    transition: .5s;
+}
+.div_image{
+    height: 20vh;
+    width: 100%;
+}
+input{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border: none;
+    border-top: 1px solid blue;
+    border-bottom: 1px solid blue;
+    border-radius: 20px;
+    width: 250px;
+    text-align: left;
+}
+#submit{
+    border: none;
+    background-color: transparent;
+    height: fit-content;
+    width: fit-content;
+    position: relative;
+    right: 35px;
+    top: 7px;
+}
+.first_section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/IMG-20260724-WA0002.jpg);
+    background-position: center;
+    background-size: cover;
+    backdrop-filter: blur(20px);
+}
+.img{
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+}
+video{
+    width: 100%;
+    height: 30vh;
+    border: none;
+    border-radius: 20px;
+}
+.submit_logo{
+    color: white;
+}
+.color input{
+    color: white;
+}

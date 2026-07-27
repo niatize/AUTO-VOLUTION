@@ -1,0 +1,22 @@
+
+@media (max-width:1000px) {
+.first_section{
+    width: 100%;
+    height: 100vh;
+    background-image:url(../img/IMG-20260724-WA0002.jpg);
+    background-size: cover; 
+    background-position: center;
+}
+.child{
+    width: 40%;
+}
+}@media (max-width:500px) {
+.first_section{
+    width: 100%;
+    height: 70vh;
+}
+.child{
+    width: 99%;
+    height: 65vh;
+}
+}

@@ -1,0 +1,23 @@
+@media (max-width:700px){
+    .child{
+        width: 80%;
+    }
+}
+@media (max-width:500px){
+    .child{
+        width: 60%;
+        margin-left: 40px;
+    }
+}
+@media (max-width:400px){
+    .child{
+        width: 50%;
+        margin-left: 14px;
+    }
+}
+@media (max-width:300px){
+    .child{
+        width: 40%;
+        margin-left: 1px;
+    }
+}
